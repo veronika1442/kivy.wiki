@@ -127,7 +127,3 @@ class TestAdBuddizApp(App):
 if __name__=="__main__":
     TestAdBuddizApp().run()
 ```
-
-## Notes
-
-Tutorial and idea by Rafał Kaczor aka [rafalo1333](https://github.com/rafalo1333).
